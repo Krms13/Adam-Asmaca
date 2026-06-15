@@ -1,12 +1,9 @@
-import threading
 import time
 import random
 import tkinter as tk
-from pickle import GLOBAL
 from tkinter import messagebox
 from tkinter import font as tkFont
 import webbrowser
-import sys
 Ekran=tk.Tk()
 Ekran.geometry("500x550")
 Ekran.title("Adam Asmaca 2.0")
@@ -15,7 +12,7 @@ custom_font2 = tkFont.Font(family="Arial", size=15)
 custom_font3 = tkFont.Font(family="Arial", size=10)
 custom_font4 = tkFont.Font(family="Arial", size=12)
 theend=7
-sayac1=91
+sayac1=120
 Ovyes = False
 baslangic = time.time()
 yapılantahmin = ""
@@ -104,7 +101,7 @@ def kapat():
     time.sleep(1)
     exit()
 def Bruh():
-    webbrowser.open_new_tab("https://www.youtube.com/")
+    webbrowser.open_new_tab("https://github.com/Krms13/Adam-Asmaca")
 def Hakkında():
     global Anmyazi1 , Anmbuton1 , Anmbuton2,Anmbuton3 ,Anmbuton4,HAKyazi1 ,HAKbuton1
     Anmyazi1.pack_forget()
@@ -249,7 +246,7 @@ def Reset1():
     Oyungiris1.pack_forget()
     Oyunbuton1.pack_forget()
     Oyunbuton2.pack_forget()
-    sayac1 = 91
+    sayac1 = 120
     sayac2 = ""
     yapılantahmin = ""
     dogrukelime = ""
@@ -263,7 +260,7 @@ def Reset2():
     Oyunbuton2.pack_forget()
     Oyungiris1.pack_forget()
     Oyunbuton1.pack_forget()
-    sayac1 = 91
+    sayac1 = 120
     sayac2 = ""
     yapılantahmin = ""
     theend = 7
@@ -284,4 +281,5 @@ def Kelime_Control():
         if theend == 0:
             Over()
 anamenu()
+Ekran.mainloop()
 Ekran.mainloop()
